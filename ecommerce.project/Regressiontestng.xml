@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="RegressionTest">
+    <classes>
+      <class name="ecommerce.project.NewTest2"/>
+      <class name="Com.tests.TestLoginPage"/>
+      <class name="ecommerce.project.NewTest3"/>
+      <class name="ecommerce.project.NewTest"/>
+      <class name="Com.tests.TestPIMPage"/>
+    </classes>
+  </test> <!-- RegressionTest -->
+</suite> <!-- Suite -->
