@@ -16,7 +16,7 @@ public class TestPIMPage {
 	  loginpage.login();
 	
 	TestNGUtils.assertTrue(CommonUtils. getElementText(loginpage.getWelcomePage(),"Welcome selenium"));
-	  
+	 System.out.println("Welcome to github");
 	  
   }
 }
